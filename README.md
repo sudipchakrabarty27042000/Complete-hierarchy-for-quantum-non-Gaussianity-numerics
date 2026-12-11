@@ -1,0 +1,2 @@
+# Complete-hierarchy-for-quantum-non-Gaussianity-numerics
+Jupyter notebook reproducing every number, table and figure of "Complete Hierarchy for Quantum Non-Gaussianity": invariant-extension semidefinite programs that certify when light is not a mixture of Gaussian states, with certified robustness bounds for the lossy single photon and a lossy Yurke-Stoler cat, and exact results for one-photon states.
